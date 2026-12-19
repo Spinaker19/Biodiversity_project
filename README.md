@@ -7,7 +7,6 @@ Le système prend un fichier WAV et dit s'il contient le chant de référence du
 ```
 audio/        fichiers WAV (référence et fichiers de test)
 notebooks/    notebook final, démonstration et notebooks des sessions
-rapport/      rapport final (PDF et sources LaTeX)
 Docx/         rapports des sessions et présentation
 src/          fonctions communes des notebooks des sessions
 ```
